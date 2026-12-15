@@ -7,7 +7,7 @@
   <meta name="description" content="Официальный сайт группы lifize: андеграунд-группа из Самарской области.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="lifize">
-  <meta property="og:description" content="Андеграунд-группа из Самарской области. Релизы, мерч и новости.">
+  <meta property="og:description" content="Андеграунд-группа из Самарской области. Релизы и новости.">
   <meta property="og:locale" content="ru_RU">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/favicon.png">
@@ -27,7 +27,6 @@
       <nav class="nav" aria-label="Основное меню">
         <a href="#releases">Релизы</a>
         <a href="#tour">Концерты</a>
-        <a href="#merch">Шмотки</a>
         <a href="#band">Группа</a>
       </nav>
 
@@ -59,15 +58,15 @@
     <section id="releases" class="section container">
       <h2 class="section__title">Релизы</h2>
       <div class="grid grid--albums">
-        <article class="album">
-          <div class="album__cover"><img class="cover-img" src="img/releases/bezrassudstvo.jpg" alt="Обложка" onerror="this.remove()"></div>
+        <article class="album album--empty">
+          <div class="album__cover"><span class="album__q">?</span></div>
           <h3>Безрассудство</h3>
-          <p class="muted">Single · 13 ноября 2026</p>
+          <p class="muted">Скоро</p>
         </article>
         <article class="album album--empty">
-          <div class="album__cover"><span class="album__q">?</span><img class="cover-img" src="img/releases/prazdnik.jpg" alt="Обложка" onerror="this.remove()"></div>
-          <h3>Праздник, которого не было</h3>
-          <p class="muted">EP · 2026 / 2027</p>
+          <div class="album__cover"><span class="album__q">?</span><img class="cover-img" src="img/releases/podruga.jpg" alt="Обложка" onerror="this.remove()"></div>
+          <h3>Подруга</h3>
+          <p class="muted">Возможно, тоже скоро</p>
         </article>
       </div>
     </section>
@@ -79,21 +78,6 @@
         <p class="muted">Как только будет наш первый концерт, появятся даты. Объявим их в <a class="text-link" href="https://t.me/lifize" target="_blank" rel="noopener">ТГК</a> и на сайте!</p>
       </div>
     </section>
-
-    <section id="merch" class="section container">
-  <h2 class="section__title">Шмотки</h2>
-  <div class="grid grid--merch">
-    <article class="card">
-      <div class="card__img card__img--tee">
-        <span class="badge">Скоро</span>
-        <img class="cover-img" src="img/merch/tshirt.jpg" alt="Футболка lifize or maily!" onerror="this.remove()">
-      </div>
-      <h3>Футболка lifize or maily!</h3>
-      <p class="muted">Футболка-оверсайз</p>
-      <div class="card__foot"><span class="price">Пока недоступно</span></div>
-    </article>
-  </div>
-</section>
 
     <section id="band" class="section container">
       <h2 class="section__title">Группа</h2>
@@ -122,24 +106,11 @@
       </div>
     </section>
 
-    <section id="info" class="section container">
-      <h2 class="section__title">Инфо</h2>
-      <div class="info">
-        <div class="info__item"><span class="muted">Ближайший релиз</span><strong>Безрассудство, 13 ноября 2026</strong></div>
-        <div class="info__item">
-          <span class="muted">Связь и концерты</span>
-          <strong>Пишите нам по любым вопросам и предложениям выступить</strong>
-          <div class="social"><a class="social__btn" href="https://t.me/lifize" target="_blank" rel="noopener">Написать в ТГК</a></div>
-        </div>
-        <div class="info__item">
-          <span class="muted">Мы в соцсетях</span>
-          <div class="social">
-            <a class="social__btn" href="https://t.me/lifize" target="_blank" rel="noopener">ТГК</a>
-            <a class="social__btn" href="https://www.tiktok.com/@gruppalifize" target="_blank" rel="noopener">TikTok</a>
-            <a class="social__btn" href="https://www.youtube.com/@gruppalifize" target="_blank" rel="noopener">YouTube</a>
-          </div>
-        </div>
-      </div>
+    <section id="about" class="section container">
+      <h2 class="section__title">info</h2>
+      <p class="about__text">lifize — самарская андеграунд-группа пока что из двух человек</p>
+      <p class="about__text">Даня 17 лет, родом из Тольятти, — создатель, солист и гитарист lifize. Он сам пишет музыку и увлекается игрой на гитаре. Основа звука, инструментала и атмосферы проекта: инди-рок, сёрф-панк и гранж. Материал продюсируется как самим автором, так и prod.kawa11X. Активно заниматься музыкой Даня начал в 2025 году, а первые релизы планируются на 2026–2027 годы.</p>
+      <p class="about__text">Олег, тоже 17 лет, родом из села Пестравка Самарской области, — барабанщик lifize.</p>
     </section>
 
   </main>
@@ -150,6 +121,28 @@
       <span class="muted">© 2026 lifize | Все права защищены.</span>
     </div>
   </footer>
+
+  <div class="dock" id="dock" role="region" aria-label="Плеер">
+    <div class="dock__disc" aria-hidden="true"><span class="dock__ring dock__ring--1"></span><span class="dock__ring dock__ring--2"></span><span class="dock__label"></span><span class="dock__notch"></span></div>
+    <div class="dock__info">
+      <span class="dock__title"></span>
+      <span class="dock__sub muted"></span>
+    </div>
+    <span class="dock__time muted">0:00</span>
+    <div class="dock__ctrl">
+      <button class="dock__btn dock__prev" type="button" aria-label="Предыдущий трек"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="6" width="2" height="12" rx="1"/><path d="M18 6v12l-9.5-6z"/></svg></button>
+      <button class="dock__btn dock__btn--main dock__play" type="button" aria-label="Играть">
+        <svg class="dock__icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="dock__icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+      <button class="dock__btn dock__next" type="button" aria-label="Следующий трек"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="17" y="6" width="2" height="12" rx="1"/><path d="M6 6v12l9.5-6z"/></svg></button>
+    </div>
+    <div class="dock__bar" aria-label="Перемотка"><div class="dock__fill"></div></div>
+    <div hidden>
+      <span data-track data-src="audio/demo.mp3" data-title="Безрассудство" data-sub="lifize · демо-отрывок"></span>
+    </div>
+    <audio preload="metadata"></audio>
+  </div>
 
 </body>
 </html>
